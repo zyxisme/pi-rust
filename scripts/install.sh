@@ -13,7 +13,7 @@
 
 set -eu
 
-REPO="bigfish1913/pi-rust"
+REPO="zyxisme/pi-rust"
 BIN="rpi"
 VERSION=""
 INSTALL_DIR=""

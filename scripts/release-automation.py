@@ -9,7 +9,7 @@ import re
 import subprocess
 import tomllib
 
-REPOSITORY = "bigfish1913/pi-rust"
+REPOSITORY = "zyxisme/pi-rust"
 VERSION = re.compile(r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)")
 RELEASE_CADENCE_START = date(2026, 12, 8)
 SHANGHAI_TIMEZONE = timezone(timedelta(hours=8))

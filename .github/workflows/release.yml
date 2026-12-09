@@ -14,8 +14,8 @@ permissions:
 
 jobs:
   detect:
-    if: github.repository == 'bigfish1913/pi-rust' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    if: github.repository == 'zyxisme/pi-rust' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-22.04-arm
     permissions:
       actions: read
       contents: read
@@ -48,7 +48,14 @@ jobs:
     name: Prepare the next Release PR
     needs: detect
     if: needs.detect.outputs.release == 'false' && inputs.prepare == true
-    runs-on: ubuntu-latest
+    runs-on:  ${{ matrix.os }}
+    strategy: 
+      matrix:
+      include:
+      - os: ubuntu-latest
+        arch: amd64
+      - os: ubuntu-22.04-arm
+        arch: arm64
     permissions:
       contents: read
       pull-requests: write

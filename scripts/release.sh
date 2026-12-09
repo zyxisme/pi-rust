@@ -24,7 +24,7 @@
 
 set -euo pipefail
 
-REPO="bigfish1913/pi-rust"
+REPO="zyxisme/pi-rust"
 # `<target>:<archive extension>` — must mirror the `archive:` column of the
 # release-binaries matrix. Each target publishes exactly ONE archive (plus its
 # `.sha256` sidecar), so requiring both formats here waits forever.
