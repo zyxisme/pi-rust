@@ -51,11 +51,11 @@ jobs:
     runs-on:  ${{ matrix.os }}
     strategy: 
       matrix:
-      include:
-      - os: ubuntu-latest
-        arch: amd64
-      - os: ubuntu-22.04-arm
-        arch: arm64
+        include:
+        - os: ubuntu-latest
+          arch: amd64
+        - os: ubuntu-22.04-arm
+          arch: arm64
     permissions:
       contents: read
       pull-requests: write
